@@ -1,0 +1,12 @@
+{
+    "graphs": {
+        "chefai": "./src/chefai/main.py:workflow"
+    },
+    "dependencies": [
+        "."                      
+    ],
+    "env": ".env",
+    "python_version": "3.11",
+    "install_command": "poetry install --no-root --only main",
+    "run_command": "poetry run uvicorn chefai.main:app --host 0.0.0.0 --port 8080"
+}
